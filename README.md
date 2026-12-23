@@ -49,3 +49,7 @@ SQL only: after step 3, run `sqlite3 rfm.db`, then `.read load.sql` and `.read q
 ![Segment summary](images/segment_summary.png)
 
 ![Top at-risk customers](images/top_at_risk.png)
+
+Author: Praveen Guvvala
+
+Aspiring Data Analyst | SQL | Excel | Power BI
